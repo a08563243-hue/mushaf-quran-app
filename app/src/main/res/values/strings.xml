@@ -1,0 +1,14 @@
+<resources>
+    <string name="app_name">مصحف المدينة</string>
+    <string name="search_hint">گەڕان بەدوای سوورەت...</string>
+    <string name="continue_reading">بەردەوامبوون لە خوێندنەوە</string>
+    <string name="athkar_button">ئەزکارەکان</string>
+    <string name="bookmarks_title">نیشانکراوەکان</string>
+    <string name="khatmah_title">بەدواداچوونی خەتمە</string>
+    <string name="font_smaller">A-</string>
+    <string name="font_larger">A+</string>
+    <string name="theme_toggle">دۆخی ڕووناکی</string>
+    <string name="bookmark_toggle">نیشانکردن</string>
+    <string name="loading">بارکردنی ئایەتەکان...</string>
+    <string name="error_loading">نەتوانرا ئایەتەکان باربکرێن. پەیوەندی ئینتەرنێتەکەت بپشکنە.</string>
+</resources>
