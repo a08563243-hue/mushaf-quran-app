@@ -376,7 +376,7 @@ class SurahActivity : AppCompatActivity() {
                 )
                 setDataSource(url)
                 setOnPreparedListener {
-                    isPlaying = true
+                    this@SurahActivity.isPlaying = true
                     btnPlayPause.text = "❚❚"
                     applyPlaybackSpeed()
                     start()
